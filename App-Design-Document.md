@@ -82,18 +82,18 @@ Two is the person who uses a personal storage unit. These are easy to break in. 
 _planning your app_
 * Find an app idea (Done)
 * Paper prototype it (Done)
-* Start making the storyboards and view and UI (10 hours)
-* Start making basic functionality (10 hours)
+* Start making the storyboards and view and UI (1.5 days)
+* Start making basic functionality (2 days)
 
 #### Week 2
 _finishing a usable build_
-* Make the Login and Firebase Backend (20 hours)
-* Make a photo scanner (5 hours)
-* Have a table view hold your QR codes (6 hours)
+* Make the Login and Firebase Backend (3 days)
+* Make a photo scanner (1 day)
+* Have a table view hold your QR codes (1 day)
 
 #### Week 3
-* Make a scanner and link it to an external page (10 hours)
-* Improve UI (10 hours)
+* Make a scanner and link it to an external page (1 - 2 days)
+* Improve UI (1 - 2 days)
 
 #### Week 4
 * Improve UI/UX (The whole week)
