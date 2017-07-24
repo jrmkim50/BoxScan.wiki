@@ -84,6 +84,7 @@ _planning your app_
 * Paper prototype it (Done)
 * Start making the storyboards and view and UI (1.5 days)
 * Start making basic functionality (2 days)
+  * Be able to login and see all your views
 
 #### Week 2
 _finishing a usable build_
