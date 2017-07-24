@@ -76,27 +76,27 @@ Two is the person who uses a personal storage unit. These are easy to break in. 
 ---
 
 ### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
+[My MVP would be able to scan a QR Code and then show you the image related to the QR Code]
 
 #### Week 1
 _planning your app_
-* Find an app idea
-* Paper prototype it
-* Start making the storyboards and view and UI
-* Start making basic functionality
+* Find an app idea (Done)
+* Paper prototype it (Done)
+* Start making the storyboards and view and UI (10 hours)
+* Start making basic functionality (10 hours)
 
 #### Week 2
 _finishing a usable build_
-* Make the Login and Firebase Backend
-* Make a photo scanner
-* Have a table view hold your QR codes
+* Make the Login and Firebase Backend (20 hours)
+* Make a photo scanner (5 hours)
+* Have a table view hold your QR codes (6 hours)
 
 #### Week 3
-* Make a scanner and link it to an external page
-* Improve UI
+* Make a scanner and link it to an external page (10 hours)
+* Improve UI (10 hours)
 
 #### Week 4
-* Improve UI/UX
+* Improve UI/UX (The whole week)
 
 #### Week 5
 _starting the polish_
