@@ -1,4 +1,4 @@
-Welcome to the ADD wiki!
+Welcome to the BoxScan Wiki!
 ## Table of Contents
   * [App Design](#app-design)
     * [Objective](#objective)
