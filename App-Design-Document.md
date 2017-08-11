@@ -95,12 +95,14 @@ _finishing a usable build_
 #### Week 3
 * Make a scanner and link it to an external page (1 - 2 days)
 * Improve UI (1 - 2 days)
-* Firebase
+* Firebase upload house names (3 hours)
+* Firebase upload box names . (5 hours)
+* Firebase upload images and qr code (7 hours)
 
 #### Week 4
 * Improve UI/UX (The whole week)
-* Firebase
-* Print
+* Firebase upload images and qr code (7 hours)
+* Print (2 hours)
 
 #### Week 5
 _starting the polish_
