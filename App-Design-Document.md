@@ -95,9 +95,12 @@ _finishing a usable build_
 #### Week 3
 * Make a scanner and link it to an external page (1 - 2 days)
 * Improve UI (1 - 2 days)
+* Firebase
 
 #### Week 4
 * Improve UI/UX (The whole week)
+* Firebase
+* Print
 
 #### Week 5
 _starting the polish_
